@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity name="DogBone.AddIn" version="0.1.9.0" />
+  <clrClass clsid="{3F2D8B19-41B9-4D91-A2E5-7AD99135D4B1}" progid="DogBone.AddIn.AddInServer" threadingModel="Both" name="DogBone.AddIn.AddInServer" runtimeVersion="" />
+  <file name="DogBone.AddIn.dll" hashalg="SHA1" />
+</assembly>

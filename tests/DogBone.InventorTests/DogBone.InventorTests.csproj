@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <PlatformTarget>x64</PlatformTarget>
+    <InventorPath Condition="'$(InventorPath)'==''">C:\Program Files\Autodesk\Inventor 2027\Bin</InventorPath>
+  </PropertyGroup>
+  <ItemGroup><ProjectReference Include="../../src/DogBone.AddIn/DogBone.AddIn.csproj" /></ItemGroup>
+  <ItemGroup><Reference Include="Autodesk.Inventor.Interop"><HintPath>$(InventorPath)\Autodesk.Inventor.Interop.dll</HintPath><EmbedInteropTypes>false</EmbedInteropTypes></Reference></ItemGroup>
+  <ItemGroup><Reference Include="stdole"><HintPath>$(InventorPath)\stdole.dll</HintPath><EmbedInteropTypes>false</EmbedInteropTypes></Reference></ItemGroup>
+</Project>

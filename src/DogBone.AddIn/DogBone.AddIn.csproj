@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <EnableComHosting>true</EnableComHosting>
+    <PlatformTarget>x64</PlatformTarget>
+    <Version>0.1.52</Version>
+    <AssemblyVersion>0.1.52.0</AssemblyVersion>
+    <ApplicationManifest>DogBone.AddIn.X.manifest</ApplicationManifest>
+    <InventorPath Condition="'$(InventorPath)'==''">C:\Program Files\Autodesk\Inventor 2027\Bin</InventorPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="DogBone.InventorTests" />
+    <ProjectReference Include="../DogBone.Core/DogBone.Core.csproj" />
+    <Reference Include="Autodesk.Inventor.Interop"><HintPath>$(InventorPath)\Autodesk.Inventor.Interop.dll</HintPath><EmbedInteropTypes>false</EmbedInteropTypes><Private>false</Private></Reference>
+    <Reference Include="stdole"><HintPath>$(InventorPath)\stdole.dll</HintPath><EmbedInteropTypes>false</EmbedInteropTypes><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>
+
+
+
+
+
+
+

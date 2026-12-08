@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Addin Type="Standard">
+  <ClassId>{3F2D8B19-41B9-4D91-A2E5-7AD99135D4B1}</ClassId>
+  <ClientId>{3F2D8B19-41B9-4D91-A2E5-7AD99135D4B1}</ClientId>
+  <DisplayName>板件连接 · 狗骨头（测试版）</DisplayName>
+  <Description>板件内角避空、均匀矩形榫卯及指接（0.1.52 测试版）</Description>
+  <Assembly>DogBone.AddIn.dll</Assembly>
+  <LoadOnStartUp>1</LoadOnStartUp>
+  <UserUnloadable>1</UserUnloadable>
+  <Hidden>0</Hidden>
+  <SupportedSoftwareVersionGreaterThan>29..</SupportedSoftwareVersionGreaterThan>
+  <SupportedSoftwareVersionLessThan>32..</SupportedSoftwareVersionLessThan>
+  <DataVersion>1</DataVersion>
+  <UserInterfaceVersion>1</UserInterfaceVersion>
+</Addin>
+
+
+
+
+
+
+
